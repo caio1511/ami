@@ -1,0 +1,73 @@
+from typing import List
+
+from app.models.patient import PatientProfile
+
+
+def get_personas() -> List[PatientProfile]:
+    return [
+        PatientProfile(
+            id="p1",
+            name="Maria Silva",
+            age=72,
+            medication_key="metoprolol",
+            dosage_mg=100,
+            comorbidities=["Mild hypertension", "Type 2 diabetes"],
+            adherence_history_pct=95.0,
+            baseline_hr=65.0,
+            baseline_hrv=38.0,
+            baseline_spo2=97.0,
+            persona_description="Consistently adherent. Lives alone but has a routine.",
+        ),
+        PatientProfile(
+            id="p2",
+            name="Jose Santos",
+            age=78,
+            medication_key="enalapril",
+            dosage_mg=20,
+            comorbidities=["Hypertension", "Chronic kidney disease stage 2"],
+            adherence_history_pct=70.0,
+            baseline_hr=70.0,
+            baseline_hrv=30.0,
+            baseline_spo2=96.0,
+            persona_description="Periodically non-adherent. Forgets weekend doses.",
+        ),
+        PatientProfile(
+            id="p3",
+            name="Ana Costa",
+            age=68,
+            medication_key="losartan",
+            dosage_mg=50,
+            comorbidities=["Hypertension"],
+            adherence_history_pct=85.0,
+            baseline_hr=68.0,
+            baseline_hrv=42.0,
+            baseline_spo2=97.0,
+            persona_description="Time-variable. Takes medication but timing is inconsistent.",
+        ),
+        PatientProfile(
+            id="p4",
+            name="Carlos Oliveira",
+            age=81,
+            medication_key="carvedilol",
+            dosage_mg=12.5,
+            comorbidities=["Heart failure", "Hypertension", "Atrial fibrillation"],
+            adherence_history_pct=55.0,
+            baseline_hr=66.0,
+            baseline_hrv=28.0,
+            baseline_spo2=96.0,
+            persona_description="Chronically non-adherent. Multiple medications, confused by regimen.",
+        ),
+        PatientProfile(
+            id="p5",
+            name="Lucia Ferreira",
+            age=75,
+            medication_key="amlodipine",
+            dosage_mg=5,
+            comorbidities=["Hypertension", "Osteoarthritis"],
+            adherence_history_pct=90.0,
+            baseline_hr=70.0,
+            baseline_hrv=35.0,
+            baseline_spo2=97.0,
+            persona_description="Consistently adherent. Caregiver helps with medication.",
+        ),
+    ]
